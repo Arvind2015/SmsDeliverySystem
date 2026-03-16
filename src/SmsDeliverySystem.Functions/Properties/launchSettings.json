@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "SmsDeliverySystem.Functions": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7223",
+      "launchBrowser": false
+    }
+  }
+}

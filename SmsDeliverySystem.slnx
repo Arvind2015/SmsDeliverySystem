@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SmsDeliverySystem.Providers.Twilio/SmsDeliverySystem.Providers.Twilio.csproj" Id="c511ad0e-8c58-4ac8-9ff8-879edb4c6f70" />
+    <Project Path="src\SmsDeliverySystem.Api\SmsDeliverySystem.Api.csproj" />
+    <Project Path="src\SmsDeliverySystem.Core\SmsDeliverySystem.Core.csproj" />
+    <Project Path="src\SmsDeliverySystem.Functions\SmsDeliverySystem.Functions.csproj" />
+  </Folder>
+</Solution>
